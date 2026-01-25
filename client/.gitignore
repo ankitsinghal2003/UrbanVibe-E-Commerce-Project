@@ -11,7 +11,20 @@ node_modules
 dist
 dist-ssr
 *.local
+.env
+.env.*.local
 
+# Dependency directories
+node_modules/
+.pnp
+.pnp.js
+# Testing
+coverage/
+.nyc_output/
+# Build directories
+build/
+out/
+# Next.js
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
